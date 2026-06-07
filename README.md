@@ -109,21 +109,25 @@ The GUI is organized into focused tabs, each mapping to a stage of the loop abov
 - **Arm Control** — Enter X/Y coordinates and command a move; the arm animates to target while the status bar reports progress.
 
 <img width="750" height="650" alt="Screenshot (2397)" src="https://github.com/user-attachments/assets/c9880365-f2c7-45e5-8934-6b501e100faa" />
+
   *Arm Control tab — enter X/Y coordinates and command a move to target.*
 
 - **PID Tuning** — Select a joint, adjust Kp/Ki/Kd live (or apply a preset), and observe the response in real-time plots.
 
 <img width="750" height="650" alt="Screenshot (1974)" src="https://github.com/user-attachments/assets/49b4e21d-a2a3-4528-83b8-d595205cc8cc" />
+
   *PID Tuning tab — adjust gains and monitor the joint response.*
 
 - **Motor Control** — Drive a motor directly via a voltage slider to test open-loop behavior.
 
 <img width="750" height="650" alt="Screenshot (1976)" src="https://github.com/user-attachments/assets/e8013ef8-38c5-4593-bf06-29c6ca420b76" />
+
   *Motor Control tab — direct voltage control for testing.*
 
 - **Analysis** — View comprehensive performance metrics (errors, torques, positions) and export simulation data.
 
 <img width="750" height="650" alt="Screenshot (1977)" src="https://github.com/user-attachments/assets/df2430d8-7d02-4fb1-9b17-1dc1edba78bc" />
+
   *Analysis tab — view metrics and export data.*
 
 ## Core Components
